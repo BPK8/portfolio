@@ -502,7 +502,7 @@ function closeProjectSlider() { projectDialog.close(); }
       text: [
         ['a[href="#hero"].nav-link', 'Beranda'],
         ['a[href="#skills"].nav-link', 'Keahlian'],
-        ['a[href="#portfolio"].nav-link', 'Proyek'],
+        ['a[href="#portfolio"].nav-link', 'Projek'],
         ['a[href="#contact"].nav-link', 'Kontak'],
         ['.intro-copy-bottom > p', 'Saya Bili Pendi Kerismawan, dikenal sebagai Biliy. Portfolio ini merangkum karya dan keahlian saya dalam pengembangan web serta desain antarmuka.'],
         ['.intro-art-note', 'Belajar, membangun, dan terus berkembang.'],
@@ -537,17 +537,17 @@ function closeProjectSlider() { projectDialog.close(); }
         ['.approach-process-heading > span', 'DARI KEBUTUHAN KE PENGALAMAN'],
         ['.career-contact-kicker', 'Kontak / Peluang profesional'],
         ['.career-contact-copy > p', 'Untuk peluang kerja atau pertanyaan tentang karya saya, silakan hubungi melalui email atau LinkedIn.'],
+        ['.intro-top > span:first-child', 'Terbuka untuk peluang kerja'],
+        ['.craft-kicker', 'Keahlian & cara kerja'],
+        ['.approach-kicker', 'Pendekatan saya'],
         ['.footer-text', 'Portfolio Bili Pendi Kerismawan — karya dan keahlian dalam Web Development & UI/UX Design.']
       ],
       nodes: [
-        ['.intro-top > span:first-child', ' Terbuka untuk peluang kerja', 'last'],
         ['.intro-primary', 'Lihat gambar saya ', 'first'],
         ['.intro-secondary', 'Hubungi saya ', 'first'],
         ['.intro-bottom > a', 'Kenali keahlian saya', 'last'],
-        ['.craft-kicker', ' Keahlian & cara kerja', 'last'],
         ['.folio-end > a', 'Diskusikan peluang kerja ', 'first'],
         ['#gallery-live-link', 'Buka website penuh ', 'first'],
-        ['.approach-kicker', ' Pendekatan saya', 'last'],
         ['.approach-link', 'Diskusikan peluang kerja ', 'first'],
         ['.approach-note', ' Terus belajar dari proses dan masukan.', 'last']
       ],
@@ -619,17 +619,17 @@ function closeProjectSlider() { projectDialog.close(); }
         ['.approach-process-heading > span', 'FROM NEEDS TO EXPERIENCE'],
         ['.career-contact-kicker', 'Contact / Professional opportunities'],
         ['.career-contact-copy > p', 'For work opportunities or questions about my work, feel free to reach out via email or LinkedIn.'],
+        ['.intro-top > span:first-child', 'Open to work opportunities'],
+        ['.craft-kicker', 'Skills & workflow'],
+        ['.approach-kicker', 'My approach'],
         ['.footer-text', 'Portfolio of Bili Pendi Kerismawan — works and skills in Web Development & UI/UX Design.']
       ],
       nodes: [
-        ['.intro-top > span:first-child', ' Open to work opportunities', 'last'],
         ['.intro-primary', 'View my work ', 'first'],
         ['.intro-secondary', 'Contact me ', 'first'],
         ['.intro-bottom > a', 'Explore my skills', 'last'],
-        ['.craft-kicker', ' Skills & workflow', 'last'],
         ['.folio-end > a', 'Discuss work opportunities ', 'first'],
         ['#gallery-live-link', 'Open live website ', 'first'],
-        ['.approach-kicker', ' My approach', 'last'],
         ['.approach-link', 'Discuss work opportunities ', 'first'],
         ['.approach-note', ' Continuously learning from process and feedback.', 'last']
       ],
