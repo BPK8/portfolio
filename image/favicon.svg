@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172b50"/>
+      <stop offset="1" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="17" y1="13" x2="48" y2="51" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d8e6ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)"/>
+  <path d="M2 22V19C2 9.61 9.61 2 19 2h26c9.39 0 17 7.61 17 17v3H2Z" fill="#fff" fill-opacity=".045"/>
+  <path d="M18 16h12.1c7 0 11.4 3.6 11.4 9.1 0 3.4-1.7 5.8-4.8 7.2 4.2 1.1 6.4 3.8 6.4 7.8 0 6.2-4.8 10-12.4 10H18V16Zm8.1 6.7v7h3.1c2.7 0 4.1-1.2 4.1-3.5 0-2.2-1.4-3.5-4.1-3.5h-3.1Zm0 13.2v7.5h4c2.9 0 4.5-1.3 4.5-3.8s-1.6-3.7-4.5-3.7h-4Z" fill="url(#shine)"/>
+  <path d="M49 31.7c3.4-1.8 4.9-3.8 4.9-6.4 0-3.2-2.6-5.3-6.4-5.3s-6.4 2.1-6.4 5.3c0 2.6 1.5 4.6 4.9 6.4-4 1.9-6 4.2-6 7.3 0 3.7 3 6 7.5 6s7.5-2.3 7.5-6c0-3.1-2-5.4-6-7.3Z" fill="none" stroke="#8ab4ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/>
+  <circle cx="50.5" cy="14.5" r="2.5" fill="#a8ccff"/>
+</svg>

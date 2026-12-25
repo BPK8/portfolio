@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biliy | Portfolio Web Developer & UI/UX Designer</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="image/favicon.svg" />
+  <link rel="alternate icon" href="image/favicon.ico" />
+  <link rel="apple-touch-icon" href="image/favicon.svg" />
+  <script>
+  (function () {
+    const savedTheme = localStorage.getItem("portfolio-theme");
+    if (savedTheme === "dark") {
+      document.documentElement.style.backgroundColor = "#060711";
+    } else {
+      document.documentElement.classList.add("theme-preload");
+    }
+  })();
+</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE61RPB6QY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HE61RPB6QY');
+  </script>
+</head>
+
+<body class="light-mode">
+
+  <div class="page-progress" id="progress-bar" aria-hidden="true"></div>
+
+<header class="site-header" id="site-header">
+  <nav class="navbar" aria-label="Navigasi utama">
+    <a href="#hero" class="brand" aria-label="Beranda Biliy">
+      <span class="brand-mark">B</span>
+      <span class="brand-accent">8</span>
+    </a>
+
+    <ul class="nav-links" id="mobile-menu">
+      <li><a href="#hero" class="nav-link active">Beranda</a></li>
+      <li><a href="#skills" class="nav-link">Keahlian</a></li>
+      <li><a href="#portfolio" class="nav-link">Proyek</a></li>
+      <li><a href="#contact" class="nav-link">Kontak</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+        <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+
+      <button
+        type="button"
+        class="icon-button theme-toggle"
+        id="theme-toggle"
+        aria-label="Ganti tema"
+      >
+        <i class="ri-moon-line" aria-hidden="true"></i>
+      </button>
+
+      <button
+        type="button"
+        class="icon-button menu-toggle"
+        id="menu-icon"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-label">Menu</span><span class="menu-strokes" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<button type="button" class="nav-backdrop" id="nav-backdrop" aria-label="Tutup navigasi" tabindex="-1" hidden></button>
+
+<main>
+  <section class="hero-section intro-section" id="hero" aria-labelledby="intro-title"><div class="hero-container intro-container"><div class="intro-top"><span><i></i> Terbuka untuk peluang kerja</span><span>INDONESIA / WEB & DESIGN</span><button type="button" id="intro-motion" aria-pressed="false" aria-label="Jeda animasi hero">Jeda animasi</button></div><div class="intro-layout"><div class="intro-copy"><p class="intro-greeting">Halo, saya <strong>Biliy.</strong></p><h1 id="intro-title">Web Developer.<br><span class="intro-outline">UI/UX</span><br><span class="intro-alive">Designer.<svg viewBox="0 0 310 25" fill="none" aria-hidden="true"><path d="M4 19C95 2 175 0 303 13"/></svg></span></h1><div class="intro-copy-bottom"><p>Saya Bili Pendi Kerismawan, dikenal sebagai Biliy. Portfolio ini merangkum karya dan keahlian saya dalam pengembangan web serta desain antarmuka.</p><div class="intro-actions"><a href="#portfolio" class="intro-primary">Lihat gambar saya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="#contact" class="intro-secondary">Hubungi saya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="intro-role"><span class="intro-role-line"></span><span>Web Developer <b>/</b> UI/UX Designer</span></div></div><div class="intro-art"><div class="intro-orbit" aria-hidden="true"></div><div class="intro-portrait"><div class="intro-photo-bar"><span>BILI PENDI KERISMAWAN / PORTFOLIO</span><span>01</span></div><img src="gambar/Profil.webp" alt="Biliy, web developer dan UI/UX designer" fetchpriority="high" decoding="async"><span class="intro-photo-signature" aria-hidden="true">B8 / Web & UI Design</span><div class="intro-photo-caption"><strong>Biliy.</strong><span>Web Development<br>& UI/UX Design</span></div></div><div class="intro-sticker intro-sticker-code" aria-hidden="true"><span>&lt;/&gt;</span><small>WEB DEVELOPMENT</small></div><div class="intro-sticker intro-sticker-design" aria-hidden="true"><span>Aa</span><small>UI/UX DESIGN</small><div><i></i><i></i><i></i></div></div><svg class="intro-spark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><path d="M50 5v90M5 50h90M18 18l64 64M18 82l64-64"/></svg><span class="intro-art-note" aria-hidden="true">Belajar, membangun, dan terus berkembang.</span></div></div><div class="intro-bottom"><a href="#skills"><span class="intro-scroll-icon" aria-hidden="true"><span></span></span>Kenali keahlian saya</a><span>PROFIL / KEAHLIAN / PROYEK</span></div></div><div class="intro-ticker" aria-hidden="true"><div><div class="intro-ticker-group"><span>DESIGN</span><b>+</b><span>DEVELOPMENT</span><b>+</b><span>UI/UX DESIGN</span><b>+</b><span>DESIGN</span><b>+</b><span>DEVELOPMENT</span><b>+</b><span>UI/UX DESIGN</span><b>+</b></div><div class="intro-ticker-group"><span>DESIGN</span><b>+</b><span>DEVELOPMENT</span><b>+</b><span>UI/UX DESIGN</span><b>+</b><span>DESIGN</span><b>+</b><span>DEVELOPMENT</span><b>+</b><span>UI/UX DESIGN</span><b>+</b></div></div></div></section>
+</main>
+
+  <!-- SKILLS -->
+ <section class="skills-section craft-section" id="skills" aria-labelledby="craft-title">
+  <div class="skills-container">
+    <header class="craft-heading">
+      <div><span class="craft-kicker"><span></span> Keahlian & cara kerja</span><h2 id="craft-title">Keahlian teknis.<br><em>Pendekatan desain.</em></h2></div>
+      <p>Keahlian yang saya gunakan dalam proyek pengembangan web dan desain antarmuka, dari menyusun layout hingga membangun interaksi dan prototipe.</p>
+    </header>
+    <div class="craft-workbench">
+      <div class="craft-preview" aria-labelledby="craft-preview-title">
+        <div class="craft-window-bar"><span class="craft-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="craft-file">interface.html</span><span aria-hidden="true">↗</span></div>
+        <div class="craft-canvas" data-craft-visual="html" aria-hidden="true">
+          <span class="craft-canvas-label">EKSPLORASI DALAM PROYEK</span>
+          <div class="craft-project-frame"><div class="craft-project-top"><span>B8 / PROJECT STUDY</span><span id="craft-study-label">NIKE — WEB CONCEPT</span></div><img id="craft-study-image" src="gambar/nike/nike1.webp" alt="" loading="lazy" decoding="async" width="1200" height="800"></div>
+          <span class="craft-annotation craft-annotation-top" id="craft-note">Layout yang punya arah.</span>
+          <div class="craft-swatch-card"><span>THE PALETTE</span><div><i></i><i></i><i></i><i></i></div><small>Berani. Tetap seimbang.</small></div>
+          <div class="craft-detail-card"><span id="craft-detail-symbol">&lt;/&gt;</span><small id="craft-detail-label">Struktur → tampilan</small></div>
+          <span class="craft-canvas-index" id="craft-canvas-index">01 — 06</span>
+          <span id="craft-code" class="craft-code-tag" hidden></span>
+        </div><div class="craft-preview-copy" aria-live="polite" aria-atomic="true"><span class="craft-preview-label" id="craft-label">01 / Fondasi antarmuka</span><h3 id="craft-preview-title">HTML & CSS</h3><p id="craft-description">Menyusun halaman dengan struktur yang jelas, layout fleksibel, dan tampilan yang pas di setiap ukuran layar.</p><div class="craft-chips" id="craft-chips"><span>Semantic HTML</span><span>Responsive layout</span><span>CSS animation</span></div></div>
+      </div>
+      <div class="craft-tools" role="group" aria-label="Pilih keahlian untuk melihat detail">
+        <div class="craft-list-heading"><span>PILIH UNTUK JELAJAHI</span><span>01 — 06</span></div>
+        <button type="button" class="craft-tool is-selected" data-craft="html" aria-pressed="true" aria-controls="craft-preview-title craft-description"><span class="craft-number">01</span><i class="ri-html5-line" aria-hidden="true"></i><span class="craft-tool-text"><strong>HTML & CSS</strong><small>Fondasi & layout responsif</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="craft-tool" data-craft="javascript" aria-pressed="false" aria-controls="craft-preview-title craft-description"><span class="craft-number">02</span><i class="ri-javascript-line" aria-hidden="true"></i><span class="craft-tool-text"><strong>JavaScript</strong><small>Interaksi & motion</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="craft-tool" data-craft="react" aria-pressed="false" aria-controls="craft-preview-title craft-description"><span class="craft-number">03</span><i class="ri-reactjs-line" aria-hidden="true"></i><span class="craft-tool-text"><strong>React</strong><small>Komponen & antarmuka</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="craft-tool" data-craft="design" aria-pressed="false" aria-controls="craft-preview-title craft-description"><span class="craft-number">04</span><i class="ri-paint-brush-line" aria-hidden="true"></i><span class="craft-tool-text"><strong>UI/UX Design</strong><small>Visual & pengalaman pengguna</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="craft-tool" data-craft="wordpress" aria-pressed="false" aria-controls="craft-preview-title craft-description"><span class="craft-number">05</span><i class="ri-wordpress-line" aria-hidden="true"></i><span class="craft-tool-text"><strong>WordPress</strong><small>Website & pengelolaan konten</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="craft-tool" data-craft="figma" aria-pressed="false" aria-controls="craft-preview-title craft-description"><span class="craft-number">06</span><i class="fa-brands fa-figma" aria-hidden="true"></i><span class="craft-tool-text"><strong>Figma</strong><small>Eksplorasi & prototipe</small></span><span class="craft-tool-arrow" aria-hidden="true">↗</span></button>
+        <a class="craft-project-link" href="#portfolio"><span>Lihat bagaimana saya menggunakannya</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="craft-bottom"><span>Detail kecil membentuk pengalaman yang utuh.</span><span>DARI SKETSA SAMPAI LAYAR</span></div>
+  </div>
+</section>
+
+<!-- Project -->
+<section class="projects-section premium-projects folio-section" id="portfolio" aria-labelledby="folio-title">
+  <div class="projects-container">
+    <header class="folio-heading">
+      <div>
+        <span class="folio-kicker">
+          PORTFOLIO / SELECTED WORK
+        </span>
+        <h2 id="folio-title">
+          Proyek & eksplorasi.
+          <br>
+          <em>
+            Bukti dari proses belajar.
+          </em>
+        </h2>
+      </div>
+      <div class="folio-intro">
+        <span class="folio-asterisk" aria-hidden="true">
+          <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <circle cx="8" cy="8" r="1.5"/>
+            <path d="m3 17 6-6 4 4 3-3 5 5"/>
+          </svg>
+        </span>
+        <p>
+          Kumpulan proyek web, konsep antarmuka, dan website perusahaan yang menunjukkan penerapan keahlian saya. Proyek konsep ditandai sebagai eksplorasi desain.
+        </p>
+      </div>
+    </header>
+    <div class="folio-toolbar">
+      <div class="folio-category-heading">
+        <span>
+          JELAJAHI BERDASARKAN
+        </span>
+        <span>
+          04 kategori
+        </span>
+      </div>
+      <div class="folio-filters" role="group" aria-label="Filter proyek">
+        <button type="button" data-folio-filter="all" class="is-active" aria-pressed="true" aria-controls="folio-project-grid">
+          <span class="folio-filter-icon">
+            <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/>
+              <rect x="14" y="14" width="7" height="7" rx="1"/>
+            </svg>
+          </span>
+          <span class="folio-filter-copy">
+            <strong>
+              Semua karya
+            </strong>
+            <small>
+              Seluruh eksplorasi
+            </small>
+          </span>
+          <span class="folio-filter-count">
+            15
+          </span>
+        </button>
+        <button type="button" data-folio-filter="concept" class="" aria-pressed="false" aria-controls="folio-project-grid">
+          <span class="folio-filter-icon">
+            <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>
+            </svg>
+          </span>
+          <span class="folio-filter-copy">
+            <strong>
+              Web concept
+            </strong>
+            <small>
+              Visual & antarmuka
+            </small>
+          </span>
+          <span class="folio-filter-count">
+            6
+          </span>
+        </button>
+        <button type="button" data-folio-filter="platform" class="" aria-pressed="false" aria-controls="folio-project-grid">
+          <span class="folio-filter-icon">
+            <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m12 3 9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>
+            </svg>
+          </span>
+          <span class="folio-filter-copy">
+            <strong>
+              Platform
+            </strong>
+            <small>
+              Produk & komunitas
+            </small>
+          </span>
+          <span class="folio-filter-count">
+            5
+          </span>
+        </button>
+        <button type="button" data-folio-filter="wordpress" class="" aria-pressed="false" aria-controls="folio-project-grid">
+          <span class="folio-filter-icon">
+            <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="3" width="14" height="18" rx="2"/>
+              <path d="M9 7h2m2 0h2M9 11h2m2 0h2M10 21v-5h4v5"/>
+            </svg>
+          </span>
+          <span class="folio-filter-copy">
+            <strong>
+              WordPress
+            </strong>
+            <small>
+              Website perusahaan
+            </small>
+          </span>
+          <span class="folio-filter-count">
+            4
+          </span>
+        </button>
+      </div>
+      <div class="folio-results-row">
+        <h3 id="folio-category-title">
+          Semua karya
+        </h3>
+        <div class="folio-display-controls">
+          <p id="folio-results" role="status">
+            15 proyek untuk dijelajahi
+          </p>
+          <div class="folio-view-switch" role="group" aria-label="Tampilan proyek">
+            <button type="button" data-folio-view="grid" class="is-active" aria-pressed="true" aria-label="Tampilan galeri" aria-controls="folio-project-grid">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </button>
+            <button type="button" data-folio-view="list" aria-pressed="false" aria-label="Tampilan daftar" aria-controls="folio-project-grid">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 5h12M9 12h12M9 19h12M3 5h.01M3 12h.01M3 19h.01"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="folio-grid" id="folio-project-grid">
+      <article class="folio-card" style="--folio-tone:var(--accent-2)" data-category="platform">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/salvora/salvora1.webp&quot;,&quot;gambar/salvora/salvora2.webp&quot;,&quot;gambar/salvora/salvora3.webp&quot;,&quot;gambar/salvora/salvora4.webp&quot;,&quot;gambar/salvora/salvora5.webp&quot;,&quot;gambar/salvora/salvora6.webp&quot;,&quot;gambar/salvora/salvora7.webp&quot;,&quot;gambar/salvora/salvora8.webp&quot;,&quot;gambar/salvora/salvora9.webp&quot;,&quot;gambar/salvora/salvora10.webp&quot;,&quot;gambar/salvora/salvora11.webp&quot;,&quot;gambar/salvora/salvora12.webp&quot;]" data-title="Salvora Cloud" data-live-url="https://salvoracloud.netlify.app/" aria-label="Lihat gambar Salvora Cloud">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 06
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/salvora/salvora1.webp" alt="Tampilan website Salvora Cloud" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://salvoracloud.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Salvora Cloud, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              12 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web Finance
+              </small>
+              <span class="folio-title">
+                Salvora Cloud
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              06
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent)" data-category="concept">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/compas/compas1.webp&quot;,&quot;gambar/compas/compas2.webp&quot;,&quot;gambar/compas/compas3.webp&quot;,&quot;gambar/compas/compas4.webp&quot;,&quot;gambar/compas/compas5.webp&quot;,&quot;gambar/compas/compas6.webp&quot;]" data-title="Compass Shoes" aria-label="Buka galeri Compass Shoes">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 02
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/compas/compas1.webp" alt="Tampilan website Compass Shoes" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://compass-soes.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Compass Shoes, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              6 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web concept
+              </small>
+              <span class="folio-title">
+                Compass Shoes
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              02
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent)" data-category="concept">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/casio/casio1.webp&quot;,&quot;gambar/casio/casio2.webp&quot;,&quot;gambar/casio/casio3.webp&quot;,&quot;gambar/casio/casio4.webp&quot;,&quot;gambar/casio/casio5.webp&quot;]" data-title="Casio Watch Store" aria-label="Buka galeri Casio Watch Store">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 03
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/casio/casio1.webp" alt="Tampilan website Casio Watch Store" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://casio-clock.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Casio Watch Store, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              5 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web concept
+              </small>
+              <span class="folio-title">
+                Casio Watch Store
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              03
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-2)" data-category="platform">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/arbi/arbi1.png&quot;,&quot;gambar/arbi/arbi2.png&quot;,&quot;gambar/arbi/arbi3.png&quot;]" data-title="ARBIzy.ID" aria-label="Buka galeri ARBIzy.ID">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 04
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/arbi/arbi1.png" alt="Tampilan website ARBIzy.ID" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://arbizyid.netlify.app" aria-label="https://arbizyid.netlify.app">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              3 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web E-commerce
+              </small>
+              <span class="folio-title">
+                ARBIzy.ID
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              04
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-2)" data-category="platform">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/fc/fc1.png&quot;,&quot;gambar/fc/fc2.png&quot;,&quot;gambar/fc/fc3.png&quot;,&quot;gambar/fc/fc4.png&quot;,&quot;gambar/fc/fc5.png&quot;,&quot;gambar/fc/fc6.png&quot;,&quot;gambar/fc/fc7.png&quot;,&quot;gambar/fc/fc8.png&quot;,&quot;gambar/fc/fc9.png&quot;,&quot;gambar/fc/fc10.png&quot;]" data-title="Raharja FC" aria-label="Buka galeri Raharja FC">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 05
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/fc/fc1.png" alt="Tampilan website Raharja FC" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://raharjafc.netlify.app" aria-label="Kunjungi website Raharja FC, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              10 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Platform & komunitas
+              </small>
+              <span class="folio-title">
+                Raharja FC
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              05
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent)" data-category="concept">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/nike/nike1.webp&quot;,&quot;gambar/nike/nike2.webp&quot;,&quot;gambar/nike/nike3.webp&quot;,&quot;gambar/nike/nike4.webp&quot;]" data-title="Nike / Visual concept" aria-label="Buka galeri Nike / Visual concept">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 01
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/nike/nike1.webp" alt="Tampilan website Nike / Visual concept" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://ecome-nike.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Nike / Visual concept, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              4 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web concept
+              </small>
+              <span class="folio-title">
+                Nike / Visual concept
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              01
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent)" data-category="concept">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/hotel/hotel1.webp&quot;,&quot;gambar/hotel/hotel2.webp&quot;,&quot;gambar/hotel/hotel3.webp&quot;,&quot;gambar/hotel/hotel4.webp&quot;,&quot;gambar/hotel/hotel5.webp&quot;,&quot;gambar/hotel/hotel6.webp&quot;,&quot;gambar/hotel/hotel7.webp&quot;]" data-title="Luxury Hotel" aria-label="Buka galeri Luxury Hotel">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 07
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/hotel/hotel1.webp" alt="Tampilan website Luxury Hotel" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://hotelmundo.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Luxury Hotel, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              7 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web concept
+              </small>
+              <span class="folio-title">
+                Luxury Hotel
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              07
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent)" data-category="concept">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/ecom/ecom1.webp&quot;,&quot;gambar/ecom/ecom2.webp&quot;,&quot;gambar/ecom/ecom3.webp&quot;,&quot;gambar/ecom/ecom4.webp&quot;,&quot;gambar/ecom/ecom5.webp&quot;,&quot;gambar/ecom/ecom6.webp&quot;]" data-title="Nike / E-commerce" aria-label="Buka galeri Nike / E-commerce">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 08
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/ecom/ecom1.webp" alt="Tampilan website Nike / E-commerce" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://nike-soes.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Nike / E-commerce, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              6 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web concept
+              </small>
+              <span class="folio-title">
+                Nike / E-commerce
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              08
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-2)" data-category="platform">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/naiqo/naiqo1.webp&quot;,&quot;gambar/naiqo/naiqo2.webp&quot;,&quot;gambar/naiqo/naiqo3.webp&quot;,&quot;gambar/naiqo/naiqo4.webp&quot;]" data-title="Naiqo.Site" aria-label="Buka galeri Naiqo.Site">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 09
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/naiqo/naiqo1.webp" alt="Tampilan website Naiqo.Site" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://naiqosite.netlify.app" aria-label="Kunjungi website Naiqo.Site, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              4 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Web E-commerce
+              </small>
+              <span class="folio-title">
+                Naiqo.Site
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              09
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-3)" data-category="wordpress">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/pmp/pmp1.webp&quot;,&quot;gambar/pmp/pmp2.webp&quot;,&quot;gambar/pmp/pmp3.webp&quot;,&quot;gambar/pmp/pmp4.webp&quot;,&quot;gambar/pmp/pmp5.webp&quot;,&quot;gambar/pmp/pmp6.webp&quot;,&quot;gambar/pmp/pmp7.webp&quot;]" data-title="Pratama Makmur Persada" aria-label="Buka galeri Pratama Makmur Persada">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 10
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/pmp/pmp1.webp" alt="Tampilan website Pratama Makmur Persada" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://pratamamakmurpersada.co.id" aria-label="Kunjungi website Pratama Makmur Persada, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              7 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                WordPress / Company profile
+              </small>
+              <span class="folio-title">
+                Pratama Makmur Persada
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              10
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-3)" data-category="wordpress">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/tamaro/tamaro1.webp&quot;,&quot;gambar/tamaro/tamaro2.webp&quot;,&quot;gambar/tamaro/tamaro3.webp&quot;,&quot;gambar/tamaro/tamaro4.webp&quot;,&quot;gambar/tamaro/tamaro5.webp&quot;,&quot;gambar/tamaro/tamaro6.webp&quot;,&quot;gambar/tamaro/tamaro7.webp&quot;,&quot;gambar/tamaro/tamaro8.webp&quot;]" data-title="Tamaro Nusantara" aria-label="Buka galeri Tamaro Nusantara">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 11
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/tamaro/tamaro1.webp" alt="Tampilan website Tamaro Nusantara" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://tamaronusantara.com" aria-label="Kunjungi website Tamaro Nusantara, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              8 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                WordPress / Company profile
+              </small>
+              <span class="folio-title">
+                Tamaro Nusantara
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              11
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-3)" data-category="wordpress">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/pum/pum1.webp&quot;,&quot;gambar/pum/pum2.webp&quot;,&quot;gambar/pum/pum3.webp&quot;,&quot;gambar/pum/pum4.webp&quot;,&quot;gambar/pum/pum5.webp&quot;,&quot;gambar/pum/pum6.webp&quot;,&quot;gambar/pum/pum7.webp&quot;]" data-title="Pranata Utama Mobilitas" aria-label="Buka galeri Pranata Utama Mobilitas">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 12
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/pum/pum1.webp" alt="Tampilan website Pranata Utama Mobilitas" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://pranatautamamobilitas.co.id" aria-label="Kunjungi website Pranata Utama Mobilitas, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              7 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                WordPress / Company profile
+              </small>
+              <span class="folio-title">
+                Pranata Utama Mobilitas
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              12
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card" style="--folio-tone:var(--accent-3)" data-category="wordpress">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/skn/skn1.webp&quot;,&quot;gambar/skn/skn2.webp&quot;,&quot;gambar/skn/skn3.webp&quot;,&quot;gambar/skn/skn4.webp&quot;,&quot;gambar/skn/skn5.webp&quot;,&quot;gambar/skn/skn6.webp&quot;,&quot;gambar/skn/skn7.webp&quot;,&quot;gambar/skn/skn8.webp&quot;]" data-title="Solusi Klik Nusantara" aria-label="Buka galeri Solusi Klik Nusantara">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 13
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/skn/skn1.webp" alt="Tampilan website Solusi Klik Nusantara" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://solusikliknusantara.co.id" aria-label="Kunjungi website Solusi Klik Nusantara, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              8 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                WordPress / Company profile
+              </small>
+              <span class="folio-title">
+                Solusi Klik Nusantara
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              13
+            </span>
+          </span>
+        </div>
+      </article>
+    
+<article class="folio-card" style="--folio-tone:var(--accent-2)" data-category="platform">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/kunyahenak/kunyahenak1.png&quot;,&quot;gambar/kunyahenak/kunyahenak2.png&quot;,&quot;gambar/kunyahenak/kunyahenak3.png&quot;,&quot;gambar/kunyahenak/kunyahenak4.png&quot;,&quot;gambar/kunyahenak/kunyahenak5.png&quot;]" data-title="Kunyah Enak" data-live-url="https://kunyah-enak.netlify.app/" aria-label="Lihat gambar Kunyah Enak">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true">
+              <span class="folio-browser-dots">
+                <i>
+                </i>
+                <i>
+                </i>
+                <i>
+                </i>
+              </span>
+              <span>
+                B8 / 14
+              </span>
+              <span>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </span>
+            <img src="gambar/kunyahenak/kunyahenak1.png" alt="Tampilan website Kunyah Enak" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">
+              Lihat gambar
+              <b>
+                <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </b>
+            </span>
+            <a class="folio-visit" href="https://kunyah-enak.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Kunyah Enak, dibuka di tab baru">
+              Kunjungi website
+              <span aria-hidden="true">
+                &#8599;
+              </span>
+            </a>
+            <span class="folio-image-count">
+              <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="16" height="16" rx="2"/>
+                <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+              </svg>
+              5 tampilan
+            </span>
+          </span>
+          <span class="folio-caption">
+            <span class="folio-name">
+              <small>
+                Food / Ordering website
+              </small>
+              <span class="folio-title">
+                Kunyah Enak
+              </span>
+            </span>
+            <span class="folio-index" aria-hidden="true">
+              06
+            </span>
+          </span>
+        </div>
+      </article>
+      <article class="folio-card folio-card-roam" style="--folio-tone:#315b49" data-category="concept" data-project="roam">
+        <div role="button" tabindex="0" class="folio-open" data-gallery="[&quot;gambar/roam/roam1.webp&quot;,&quot;gambar/roam/roam2.webp&quot;,&quot;gambar/roam/roam3.webp&quot;,&quot;gambar/roam/roam4.webp&quot;,&quot;gambar/roam/roam5.webp&quot;,&quot;gambar/roam/roam6.webp&quot;]" data-title="Roam — Travel Platform" data-live-url="https://roam-treveling.netlify.app" aria-label="Lihat gambar Roam — Travel Platform">
+          <span class="folio-media">
+            <span class="folio-browser" aria-hidden="true"><span class="folio-browser-dots"><i></i><i></i><i></i></span><span>ROAM / TRAVEL PLATFORM</span><span><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span></span>
+            <img src="gambar/roam/roam1.webp" alt="Halaman utama Roam, platform eksplorasi destinasi wisata" loading="lazy" decoding="async">
+            <span class="folio-view" aria-hidden="true">Lihat gambar<b><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></b></span>
+            <a class="folio-visit" href="https://roam-treveling.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi website Roam, dibuka di tab baru">Kunjungi website<span aria-hidden="true">&#8599;</span></a>
+            <span class="folio-image-count"><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="16" height="16" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg>6 tampilan</span>
+          </span>
+          <span class="folio-caption"><span class="folio-name"><small>Travel / Destination discovery</small><span class="folio-title">Roam Travel</span></span><span class="folio-index" aria-hidden="true">01</span></span>
+        </div>
+      </article></div>
+    <div class="folio-end">
+      <span>
+        Ingin mengenal kemampuan dan karya saya lebih lanjut?
+      </span>
+      <a href="#contact">
+        Diskusikan peluang kerja
+        <span>
+          <svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Project gallery -->
+<dialog class="folio-dialog" id="project-slider" aria-labelledby="gallery-title"><div class="folio-dialog-top"><div><span>PROJECT GALLERY</span><h2 id="gallery-title">Detail proyek</h2></div><button type="button" id="gallery-close" aria-label="Tutup galeri"><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="folio-dialog-stage"><img id="slider-img" alt="Detail proyek"><p id="gallery-error" hidden>Gambar belum bisa dimuat. Coba tampilan berikutnya.</p></div><div class="folio-dialog-bottom"><button type="button" id="gallery-prev" aria-label="Gambar sebelumnya"><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><span id="gallery-counter" aria-live="polite"></span><button type="button" id="gallery-next" aria-label="Gambar berikutnya"><svg class="folio-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><a id="gallery-live-link" class="gallery-live-link" href="https://salvoracloud.netlify.app/" target="_blank" rel="noopener noreferrer" hidden>Buka website penuh <span aria-hidden="true">↗</span></a></div></dialog>
+
+<!-- Contact -->
+<section class="philosophy-section approach-section" id="philosophy" aria-labelledby="approach-title">
+  <div class="philosophy-container">
+    <div class="approach-panel">
+      <div class="approach-copy">
+        <span class="approach-kicker"><span></span> Pendekatan saya</span>
+        <h2 id="approach-title">Tampilan yang jelas.<br>Kode yang terarah.<br><em>Detail yang berarti.</em></h2>
+        <p>Saya melihat desain dan pengembangan sebagai satu proses. Memahami kebutuhan, menyusun antarmuka, lalu menguji bagaimana semuanya bekerja bersama.</p>
+        <a class="approach-link" href="#contact">Diskusikan peluang kerja <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <span class="approach-signature">Biliy <span>/ Web Developer & UI/UX Designer</span></span>
+      </div>
+      <div class="approach-process">
+        <div class="approach-process-heading"><span>DARI KEBUTUHAN KE PENGALAMAN</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h12M4 17h8"/></svg></div>
+        <ol>
+          <li><span class="approach-step">01</span><div><h3>Pahami dulu.</h3><p>Kenali tujuan, konteks, dan kebutuhan pengguna sebelum menentukan arah.</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></li>
+          <li><span class="approach-step">02</span><div><h3>Rancang dengan tujuan.</h3><p>Susun hierarki dan interaksi yang membuat antarmuka mudah dipahami.</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg></li>
+          <li><span class="approach-step">03</span><div><h3>Bangun, uji, perbaiki.</h3><p>Terjemahkan desain menjadi kode, periksa hasilnya, dan rapikan detailnya.</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></li>
+        </ol>
+        <div class="approach-note"><span></span> Terus belajar dari proses dan masukan.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section career-contact" id="contact" aria-labelledby="career-contact-title">
+  <div class="contact-container career-contact-layout">
+    <div class="career-contact-copy">
+      <span class="career-contact-kicker">Kontak / Peluang profesional</span>
+      <h2 id="career-contact-title">Mari terhubung.<br><em>Mulai percakapan.</em></h2>
+      <p>Untuk peluang kerja atau pertanyaan tentang karya saya, silakan hubungi melalui email atau LinkedIn.</p>
+    </div>
+    <div class="career-contact-links">
+      <a href="mailto:kerismawan2005@gmail.com" class="career-contact-link"><span class="career-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span><span class="career-contact-detail"><small>Email</small><strong>kerismawan2005@gmail.com</strong></span><svg class="career-contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="https://www.linkedin.com/in/bili-pendi-kerismawan-3720b5277" class="career-contact-link"><span class="career-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7h.01M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg></span><span class="career-contact-detail"><small>LinkedIn</small><strong>Bili Pendi Kerismawan</strong></span><svg class="career-contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="#hero" class="brand footer-logo" aria-label="Beranda Biliy">
+        <span class="brand-mark">B</span>
+        <span class="brand-accent">8</span>
+      </a>
+      <p class="footer-text">
+        Portfolio Bili Pendi Kerismawan — karya dan keahlian dalam Web Development & UI/UX Design.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 B8. All Rights Reserved.</p>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/biliy.08" class="social-link" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com/bilvarr" class="social-link" aria-label="X / Twitter">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://tiktok.com/@user8359301222" class="social-link" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/bili-pendi-kerismawan-3720b5277?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+
+
